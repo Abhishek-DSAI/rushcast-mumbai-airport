@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.png binary
+*.csv text eol=crlf
+output/*.html linguist-generated=true
+outputs/** linguist-generated=true

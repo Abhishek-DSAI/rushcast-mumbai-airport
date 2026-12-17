@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rushcast — Mumbai airport simulator</title>
+<meta name="description" content="Explore the next flight rush at Mumbai airport. Forecast passenger volumes, replay a day and test how entry gates affect simulated waits.">
+<style>{{CSS}}</style>
+</head>
+<body>
+<header class="header">
+ <div class="wrap top">
+   <a class="logo" href="#simulator" aria-label="Rushcast simulator"><span class="brandIcon" data-icon="plane"></span>Rushcast</a>
+   <nav aria-label="Workspace">
+    <button id="toSim" data-page="simulator" aria-pressed="true">Simulator</button>
+    <button id="toOutlook" data-page="outlook" aria-pressed="false">30-day outlook</button>
+    <button id="toData" data-page="method" aria-pressed="false">Model &amp; data</button>
+   </nav>
+   <div class="right">
+    <div class="wall" title="Mumbai local time"><span data-icon="clock"></span><span id="now"></span> IST</div>
+    <button class="btn" id="export"><span data-icon="download"></span> Export CSV</button>
+   </div>
+ </div>
+</header>
+<main class="wrap">
+<section id="simulator">
+ <div class="hero">
+   <img class="art" alt="" src="data:image/png;base64,{{BANNER}}">
+   <div class="place"><span>BOM</span> Mumbai <b>/</b> Chhatrapati Shivaji Maharaj International Airport</div>
+   <h1>Airport rush simulator</h1>
+   <div class="dateRow">
+     <div class="dateSelector">
+       <button id="prevDay" aria-label="Previous day" data-icon="left"></button>
+       <label class="calendar" for="day"><span data-icon="calendar"></span><span id="dateText"></span>
+        <input type="date" id="day" aria-label="Select forecast date"></label>
+       <button id="nextDay" aria-label="Next day" data-icon="right"></button>
+     </div>
+     <button id="today" title="Simulate today at Mumbai’s current time">Today</button><button id="tomorrow">Tomorrow</button>
+   </div>
+ </div>
+ <div class="metrics panel" aria-live="polite">
+   <div><span data-icon="users" class="badge"></span><div><h3>Daily passengers</h3><strong id="dailyPax"></strong><small id="paxDetail"></small></div></div>
+   <div><span data-icon="rise" class="badge orange"></span><div><h3>Busiest entry hour</h3><strong id="peakTime"></strong><small id="peakDetail"></small></div></div>
+   <div><span data-icon="timer" class="badge lilac"></span><div><h3>Longest entry wait</h3><strong id="maxWait"></strong><small id="waitDetail"></small></div></div>
+   <div><span data-icon="leaf" class="badge green"></span><div><h3>Quietest daytime hour</h3><strong id="quiet"></strong><small id="quietDetail"></small></div></div>
+ </div>
+ <div class="mainGrid">
+  <article class="panel plotCard">
+   <div class="row">
+    <h2>Passenger flow</h2>
+    <div class="switch" id="plotMode"><button data-mode="flow" aria-pressed="true">Entries</button><button data-mode="delay" aria-pressed="false">Wait time</button></div>
+   </div>
+   <div class="legend"><span id="measure"></span><span id="threshold"></span><button id="follow" class="rightHint" aria-pressed="false" title="Follow the Mumbai clock using simulated traffic"><span data-icon="clock"></span>Follow IST</button></div>
+   <div id="graph" aria-label="Select a time on the curve or use the slider below">
+    <svg id="curve" width="100%" height="100%" role="img" aria-label="Estimated passenger flow"></svg><div id="point"></div><div id="labelPoint"></div>
+   </div>
+   <div class="transport">
+    <button id="play" title="Play day" aria-label="Play day" data-icon="play"></button>
+    <div class="simRead"><span id="clockSim">05:00</span><small id="statusTime">Simulated</small></div>
+    <input type="range" aria-label="Simulation time in minutes" id="scrub" min="0" max="1439" value="300">
+    <button id="rewind" title="Back to midnight" aria-label="Back to midnight" data-icon="back"></button>
+    <label class="speed" title="Playback speed"><select id="speed" aria-label="Playback speed"><option value="15">½×</option><option value="30" selected>1×</option><option value="60">2×</option><option value="120">4×</option></select></label>
+   </div>
+  </article>
+  <aside class="panel controls">
+   <div class="row"><h2>Scenario controls</h2><button class="link" id="reset"><span data-icon="reset"></span>Reset</button></div>
+   <div class="presets"><button data-preset="base" aria-pressed="true">Normal</button><button data-preset="busy">Peak day</button><button data-preset="short">Fewer gates</button></div>
+   <div class="control"><label for="demand">Passenger demand <output id="demandVal"></output></label><input type="range" id="demand" min="-20" max="30" step="1" value="0"></div>
+   <div class="control"><label for="gates">Open entry gates <output id="gatesVal"></output></label><input type="range" id="gates" min="12" max="60" value="26"></div>
+   <div class="control"><label for="rate">Passengers per gate per hour <output id="rateVal"></output></label><input type="range" id="rate" min="90" max="210" step="5" value="140"></div>
+   <div class="advice"><span data-icon="idea"></span><div id="adviceText"></div></div>
+  </aside>
+ </div>
+ <div class="note"><span data-icon="info"></span><span id="basis"></span><button class="link" data-page="method">How it works</button></div>
+ <article class="panel monitor">
+   <div class="row"><div class="inline"><h2>Entry queue</h2><span class="timecopy" id="timeCopy"></span></div><button class="link" id="goPeak">Jump to longest wait <span data-icon="right"></span></button></div>
+   <div class="monitorInside">
+     <div class="flowchart">
+       <div class="row"><span>Departing passengers</span><span id="laneCaption"></span></div>
+       <canvas id="flowCanvas" role="img" aria-label="Illustration of passengers queuing at entry gates"></canvas>
+       <small>Illustration of passenger flow. Each dot represents a group.</small>
+     </div>
+     <div class="readouts">
+       <div><span>Entry rate</span><b id="activeRate"></b></div><div><span>Waiting now</span><b id="activeQueue"></b></div><div><span>Entry wait</span><b id="activeWait"></b></div>
+       <p id="nowNarrative"></p>
+     </div>
+   </div>
+ </article>
+ <article class="panel week">
+  <div class="row"><h2>Next seven days</h2><button class="link" data-page="outlook">30-day outlook <span data-icon="right"></span></button></div>
+  <div class="strip" id="weekStrip"></div>
+  <small>Estimated daily passengers and longest entry wait under the current settings. Select a day to simulate it.</small>
+ </article>
+</section>
+<section id="outlook" hidden>
+ <div class="pageTop"><div><div class="overline">BOM &nbsp; / &nbsp; MUMBAI</div><h1>30-day outlook</h1></div><button class="btn" id="adjust"><span data-icon="tune"></span>Adjust scenario</button></div>
+ <p class="description" id="config"></p>
+ <div class="panel outlookPanel">
+   <div class="row"><h2 id="outlookPeriod"></h2><div class="inline"><button class="btn" id="earlier" aria-label="Previous 30 days" data-icon="left"></button><button class="btn" id="outToday">Today</button><button class="btn" id="later" aria-label="Next 30 days" data-icon="right"></button></div></div>
+   <div class="spotlight" id="takeaways"></div>
+   <div class="row tableHeading"><h2>Daily forecasts</h2><label>Sort by <select id="sort"><option value="date">Date</option><option value="volume">Most passengers</option><option value="delay">Longest wait</option><option value="calm">Shortest wait</option></select></label></div>
+   <div id="tableScroll"><table><thead><tr><th>Date</th><th>Passengers</th><th>Peak entry hour</th><th>Longest wait</th><th>Gates for ≤10 min</th><th>Schedule</th><th></th></tr></thead><tbody id="dayTable"></tbody></table></div>
+   <p class="footText">Select a date to open the day simulator. The current scenario applies throughout this comparison. Estimated queues describe entry gates only.</p>
+ </div>
+</section>
+<section id="method" hidden>
+ <div class="pageTop"><div><div class="overline">BOM &nbsp; / &nbsp; MUMBAI</div><h1>Model &amp; data</h1></div><button class="btn" data-page="simulator"><span data-icon="left"></span>Simulator</button></div>
+ <p class="description">Rushcast is an independent planning simulation. It has no connection to airport sensors, booking records or live queues.</p>
+ <div class="dataGrid">
+  <article class="panel explain">
+   <h2>How the estimate works</h2>
+   <h3>1 &nbsp; Monthly passengers</h3>
+   <p>118 months of <a href="https://biharinfratales.com/airports/mumbai">Mumbai traffic data</a> through October 2026 supply the starting point. The daily-rate model uses seasonal patterns from 2017–19 and 2023–25, plus the latest three months of activity. The <a href="https://www.aai.aero/sites/default/files/traffic-news/Oct2k26Annex3.pdf#page=5">AAI report</a> lists Navi Mumbai separately.</p>
+   <h3>2 &nbsp; Daily and hourly patterns</h3>
+   <p>The included <a href="https://www.flightsfrom.com/BOM/departures?departureDate=2026-12-18">departure schedules</a> cover 14–27 December 2026. We divide each monthly total across days in proportion to flights, separately for domestic and international traffic. Other dates use averages from the same weekday in those two weeks. We assume constant passengers per flight within each segment and month.</p>
+   <h3>3 &nbsp; From departures to entry gates</h3>
+   <p>The <a href="https://csmia-mumbai.adaniairports.com/-/media/Images/AdaniAirMumbai/Latest-Images/Enviroment_And_Sustainability/Report-FY-2025.pdf#page=14">airport’s FY2025 figures</a> imply departure shares of 50.3% for domestic and 51.5% for international passengers. We spread entries around <a href="https://csmia-mumbai.adaniairports.com/en/passenger-guide/departure-guide">two and four hours before flights</a>, respectively, with an assumed 45-minute standard deviation. Early departures can produce entries the previous evening.</p>
+   <h3>4 &nbsp; The queue calculation</h3>
+   <p>Every 15 minutes we add estimated entrants to the waiting queue, serve up to a quarter of hourly capacity and carry the rest forward. The wait equals the remaining queue divided by service capacity per minute. A full day of warm-up supplies the opening queue. Capacity stays constant throughout both days.</p>
+   <p>The model pools terminal entry gates. It excludes check-in, security and immigration waits. A <a href="https://indianexpress.com/article/cities/mumbai/mumbai-airport-entry-points-9386349/lite/">2024 capacity report</a> informs the starting rate of 140 passengers per gate per hour. Active gates, the ten-minute target and the peak-day scenario are planning assumptions.</p>
+  </article>
+  <aside class="dataStack">
+   <article class="panel explain">
+     <h2>Use a newer schedule</h2>
+     <p>Import a CSV with 96 rows per date. Use flight counts for each 15-minute interval in IST. New dates replace that day’s profile and redistribute its month’s totals. Imports stay in this tab until you clear them or reload.</p>
+     <div class="fileArea"><input type="file" id="upload" accept=".csv,text/csv" hidden><button id="browse" class="btn primary"><span data-icon="upload"></span>Import CSV</button><button id="template" class="link">Sample CSV <span data-icon="download"></span></button></div>
+     <p id="uploadResult" role="status"></p><button class="link" id="clear" hidden>Clear imported schedule</button>
+   </article>
+   <article class="panel explain">
+    <h2>Entry assumptions</h2>
+    <div class="control"><label for="share">Departures using entry gates <output id="shareVal"></output></label><input type="range" id="share" min="50" max="100" value="90"></div>
+    <p>The default reserves 10% for transfers or bypasses. Changing this estimate affects queues and leaves total airport traffic unchanged.</p>
+   </article>
+   <article class="panel explain">
+    <h2>What has been tested?</h2>
+    <p>The monthly model’s weighted absolute percentage error was 4.28% for monthly updates and 5.58% for one fixed 14-month forecast. Both tests cover September 2025 to October 2026.</p>
+    <p><b>Daily and hourly estimates have no measured accuracy score.</b> Flight counts do not show how full each plane is. Holidays, weather and route moves may change the pattern.</p>
+   </article>
+  </aside>
+ </div>
+</section>
+<footer><span>Rushcast &nbsp; / &nbsp; BOM</span><span>Independent simulation &nbsp; • &nbsp; All times in IST</span></footer>
+</main>
+<script>const inputs={{DATA}};</script>
+<script>{{ENGINE}}</script>
+<script>{{APP}}</script>
+</body>
+</html>

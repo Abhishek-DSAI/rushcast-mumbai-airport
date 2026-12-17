@@ -1,0 +1,3219 @@
+{
+  "history": [
+    {
+      "month": "2017-01",
+      "domestic": 2951492,
+      "international": 1163076,
+      "total": 4114568
+    },
+    {
+      "month": "2017-02",
+      "domestic": 2585901,
+      "international": 1004110,
+      "total": 3590011
+    },
+    {
+      "month": "2017-03",
+      "domestic": 2636364,
+      "international": 1037792,
+      "total": 3674156
+    },
+    {
+      "month": "2017-04",
+      "domestic": 2631112,
+      "international": 1045541,
+      "total": 3676653
+    },
+    {
+      "month": "2017-05",
+      "domestic": 2994953,
+      "international": 1220795,
+      "total": 4215748
+    },
+    {
+      "month": "2017-06",
+      "domestic": 2744459,
+      "international": 1078723,
+      "total": 3823182
+    },
+    {
+      "month": "2017-07",
+      "domestic": 2773280,
+      "international": 1115313,
+      "total": 3888593
+    },
+    {
+      "month": "2017-08",
+      "domestic": 2827209,
+      "international": 1094415,
+      "total": 3921624
+    },
+    {
+      "month": "2017-09",
+      "domestic": 2711355,
+      "international": 992581,
+      "total": 3703936
+    },
+    {
+      "month": "2017-10",
+      "domestic": 2901098,
+      "international": 1126027,
+      "total": 4027125
+    },
+    {
+      "month": "2017-11",
+      "domestic": 3000848,
+      "international": 1154581,
+      "total": 4155429
+    },
+    {
+      "month": "2017-12",
+      "domestic": 3112940,
+      "international": 1300294,
+      "total": 4413234
+    },
+    {
+      "month": "2018-01",
+      "domestic": 3129079,
+      "international": 1271001,
+      "total": 4400080
+    },
+    {
+      "month": "2018-02",
+      "domestic": 2917790,
+      "international": 1088174,
+      "total": 4005964
+    },
+    {
+      "month": "2018-03",
+      "domestic": 3105654,
+      "international": 1159208,
+      "total": 4264862
+    },
+    {
+      "month": "2018-04",
+      "domestic": 3020411,
+      "international": 1127277,
+      "total": 4147688
+    },
+    {
+      "month": "2018-05",
+      "domestic": 3083721,
+      "international": 1233219,
+      "total": 4316940
+    },
+    {
+      "month": "2018-06",
+      "domestic": 2873863,
+      "international": 1132205,
+      "total": 4006068
+    },
+    {
+      "month": "2018-07",
+      "domestic": 2993363,
+      "international": 1151803,
+      "total": 4145166
+    },
+    {
+      "month": "2018-08",
+      "domestic": 2948251,
+      "international": 1161053,
+      "total": 4109304
+    },
+    {
+      "month": "2018-09",
+      "domestic": 2847387,
+      "international": 1158407,
+      "total": 4005794
+    },
+    {
+      "month": "2018-10",
+      "domestic": 2819341,
+      "international": 1142684,
+      "total": 3962025
+    },
+    {
+      "month": "2018-11",
+      "domestic": 2832982,
+      "international": 1272866,
+      "total": 4105848
+    },
+    {
+      "month": "2018-12",
+      "domestic": 3046880,
+      "international": 1360150,
+      "total": 4407030
+    },
+    {
+      "month": "2019-01",
+      "domestic": 2984842,
+      "international": 1354746,
+      "total": 4339588
+    },
+    {
+      "month": "2019-02",
+      "domestic": 2529642,
+      "international": 1168148,
+      "total": 3697790
+    },
+    {
+      "month": "2019-03",
+      "domestic": 2412096,
+      "international": 1159726,
+      "total": 3571822
+    },
+    {
+      "month": "2019-04",
+      "domestic": 2328891,
+      "international": 993144,
+      "total": 3322035
+    },
+    {
+      "month": "2019-05",
+      "domestic": 2839095,
+      "international": 1053465,
+      "total": 3892560
+    },
+    {
+      "month": "2019-06",
+      "domestic": 2891923,
+      "international": 1025564,
+      "total": 3917487
+    },
+    {
+      "month": "2019-07",
+      "domestic": 2867461,
+      "international": 1001859,
+      "total": 3869320
+    },
+    {
+      "month": "2019-08",
+      "domestic": 2965436,
+      "international": 1037839,
+      "total": 4003275
+    },
+    {
+      "month": "2019-09",
+      "domestic": 2841489,
+      "international": 996676,
+      "total": 3838165
+    },
+    {
+      "month": "2019-10",
+      "domestic": 2914226,
+      "international": 1058983,
+      "total": 3973209
+    },
+    {
+      "month": "2019-11",
+      "domestic": 3074219,
+      "international": 1175318,
+      "total": 4249537
+    },
+    {
+      "month": "2019-12",
+      "domestic": 3118558,
+      "international": 1262394,
+      "total": 4380952
+    },
+    {
+      "month": "2020-01",
+      "domestic": 3059644,
+      "international": 1242827,
+      "total": 4302471
+    },
+    {
+      "month": "2020-02",
+      "domestic": 2945619,
+      "international": 1036205,
+      "total": 3981824
+    },
+    {
+      "month": "2020-03",
+      "domestic": 1671216,
+      "international": 471278,
+      "total": 2142494
+    },
+    {
+      "month": "2020-04",
+      "domestic": 1095,
+      "international": 7956,
+      "total": 9051
+    },
+    {
+      "month": "2020-05",
+      "domestic": 37937,
+      "international": 10380,
+      "total": 48317
+    },
+    {
+      "month": "2020-06",
+      "domestic": 223810,
+      "international": 38234,
+      "total": 262044
+    },
+    {
+      "month": "2020-07",
+      "domestic": 271430,
+      "international": 65930,
+      "total": 337360
+    },
+    {
+      "month": "2020-08",
+      "domestic": 407883,
+      "international": 67567,
+      "total": 475450
+    },
+    {
+      "month": "2020-09",
+      "domestic": 652626,
+      "international": 77594,
+      "total": 730220
+    },
+    {
+      "month": "2020-10",
+      "domestic": 956728,
+      "international": 103250,
+      "total": 1059978
+    },
+    {
+      "month": "2020-11",
+      "domestic": 1313451,
+      "international": 144461,
+      "total": 1457912
+    },
+    {
+      "month": "2020-12",
+      "domestic": 1401186,
+      "international": 181563,
+      "total": 1582749
+    },
+    {
+      "month": "2021-01",
+      "domestic": 1552969,
+      "international": 177974,
+      "total": 1730943
+    },
+    {
+      "month": "2021-02",
+      "domestic": 1612934,
+      "international": 167159,
+      "total": 1780093
+    },
+    {
+      "month": "2021-03",
+      "domestic": 1404250,
+      "international": 176444,
+      "total": 1580694
+    },
+    {
+      "month": "2021-04",
+      "domestic": 903905,
+      "international": 137213,
+      "total": 1041118
+    },
+    {
+      "month": "2021-05",
+      "domestic": 380495,
+      "international": 54185,
+      "total": 434680
+    },
+    {
+      "month": "2021-06",
+      "domestic": 633178,
+      "international": 61717,
+      "total": 694895
+    },
+    {
+      "month": "2021-07",
+      "domestic": 1005761,
+      "international": 101203,
+      "total": 1106964
+    },
+    {
+      "month": "2021-08",
+      "domestic": 1402369,
+      "international": 184787,
+      "total": 1587156
+    },
+    {
+      "month": "2021-09",
+      "domestic": 1488254,
+      "international": 234963,
+      "total": 1723217
+    },
+    {
+      "month": "2021-10",
+      "domestic": 2005635,
+      "international": 310370,
+      "total": 2316005
+    },
+    {
+      "month": "2021-11",
+      "domestic": 2430735,
+      "international": 370850,
+      "total": 2801585
+    },
+    {
+      "month": "2021-12",
+      "domestic": 2537960,
+      "international": 451212,
+      "total": 2989172
+    },
+    {
+      "month": "2022-01",
+      "domestic": 1383435,
+      "international": 370681,
+      "total": 1754116
+    },
+    {
+      "month": "2022-02",
+      "domestic": 1902753,
+      "international": 367223,
+      "total": 2269976
+    },
+    {
+      "month": "2022-03",
+      "domestic": 2490422,
+      "international": 538586,
+      "total": 3029008
+    },
+    {
+      "month": "2022-04",
+      "domestic": 2464301,
+      "international": 598846,
+      "total": 3063147
+    },
+    {
+      "month": "2022-05",
+      "domestic": 2777217,
+      "international": 770072,
+      "total": 3547289
+    },
+    {
+      "month": "2022-06",
+      "domestic": 2350266,
+      "international": 825971,
+      "total": 3176237
+    },
+    {
+      "month": "2022-07",
+      "domestic": 2152365,
+      "international": 835519,
+      "total": 2987884
+    },
+    {
+      "month": "2022-08",
+      "domestic": 2446573,
+      "international": 853427,
+      "total": 3300000
+    },
+    {
+      "month": "2022-09",
+      "domestic": 2487161,
+      "international": 841087,
+      "total": 3328248
+    },
+    {
+      "month": "2022-10",
+      "domestic": 2652883,
+      "international": 947625,
+      "total": 3600508
+    },
+    {
+      "month": "2022-11",
+      "domestic": 2911077,
+      "international": 1025650,
+      "total": 3936727
+    },
+    {
+      "month": "2022-12",
+      "domestic": 3174309,
+      "international": 1164657,
+      "total": 4338966
+    },
+    {
+      "month": "2023-01",
+      "domestic": 3186565,
+      "international": 1173305,
+      "total": 4359870
+    },
+    {
+      "month": "2023-02",
+      "domestic": 3030545,
+      "international": 1049133,
+      "total": 4079678
+    },
+    {
+      "month": "2023-03",
+      "domestic": 3089815,
+      "international": 1121929,
+      "total": 4211744
+    },
+    {
+      "month": "2023-04",
+      "domestic": 3021836,
+      "international": 992987,
+      "total": 4014823
+    },
+    {
+      "month": "2023-05",
+      "domestic": 3198677,
+      "international": 1145129,
+      "total": 4343806
+    },
+    {
+      "month": "2023-06",
+      "domestic": 3040291,
+      "international": 1148006,
+      "total": 4188297
+    },
+    {
+      "month": "2023-07",
+      "domestic": 3014063,
+      "international": 1174362,
+      "total": 4188425
+    },
+    {
+      "month": "2023-08",
+      "domestic": 3201736,
+      "international": 1128013,
+      "total": 4329749
+    },
+    {
+      "month": "2023-09",
+      "domestic": 3173177,
+      "international": 1093625,
+      "total": 4266802
+    },
+    {
+      "month": "2023-10",
+      "domestic": 3114205,
+      "international": 1140990,
+      "total": 4255195
+    },
+    {
+      "month": "2023-11",
+      "domestic": 3191208,
+      "international": 1269765,
+      "total": 4460973
+    },
+    {
+      "month": "2023-12",
+      "domestic": 3504149,
+      "international": 1385529,
+      "total": 4889678
+    },
+    {
+      "month": "2024-01",
+      "domestic": 3465682,
+      "international": 1361859,
+      "total": 4827541
+    },
+    {
+      "month": "2024-02",
+      "domestic": 3308273,
+      "international": 1243363,
+      "total": 4551636
+    },
+    {
+      "month": "2024-03",
+      "domestic": 3268714,
+      "international": 1235115,
+      "total": 4503829
+    },
+    {
+      "month": "2024-04",
+      "domestic": 3204127,
+      "international": 1157175,
+      "total": 4361302
+    },
+    {
+      "month": "2024-05",
+      "domestic": 3398390,
+      "international": 1308243,
+      "total": 4706633
+    },
+    {
+      "month": "2024-06",
+      "domestic": 3130650,
+      "international": 1261804,
+      "total": 4392454
+    },
+    {
+      "month": "2024-07",
+      "domestic": 3088116,
+      "international": 1282465,
+      "total": 4370581
+    },
+    {
+      "month": "2024-08",
+      "domestic": 3218276,
+      "international": 1239071,
+      "total": 4457347
+    },
+    {
+      "month": "2024-09",
+      "domestic": 3214742,
+      "international": 1179071,
+      "total": 4393813
+    },
+    {
+      "month": "2024-10",
+      "domestic": 3169784,
+      "international": 1253805,
+      "total": 4423589
+    },
+    {
+      "month": "2024-11",
+      "domestic": 3403020,
+      "international": 1372746,
+      "total": 4775766
+    },
+    {
+      "month": "2024-12",
+      "domestic": 3553399,
+      "international": 1503029,
+      "total": 5056428
+    },
+    {
+      "month": "2025-01",
+      "domestic": 3518811,
+      "international": 1475428,
+      "total": 4994239
+    },
+    {
+      "month": "2025-02",
+      "domestic": 3270849,
+      "international": 1296886,
+      "total": 4567735
+    },
+    {
+      "month": "2025-03",
+      "domestic": 3353704,
+      "international": 1268831,
+      "total": 4622535
+    },
+    {
+      "month": "2025-04",
+      "domestic": 3292834,
+      "international": 1273499,
+      "total": 4566333
+    },
+    {
+      "month": "2025-05",
+      "domestic": 3275437,
+      "international": 1342584,
+      "total": 4618021
+    },
+    {
+      "month": "2025-06",
+      "domestic": 3152371,
+      "international": 1280195,
+      "total": 4432566
+    },
+    {
+      "month": "2025-07",
+      "domestic": 3062130,
+      "international": 1344446,
+      "total": 4406576
+    },
+    {
+      "month": "2025-08",
+      "domestic": 3194908,
+      "international": 1327047,
+      "total": 4521955
+    },
+    {
+      "month": "2025-09",
+      "domestic": 3125307,
+      "international": 1278826,
+      "total": 4404133
+    },
+    {
+      "month": "2025-10",
+      "domestic": 3218840,
+      "international": 1405591,
+      "total": 4624431
+    },
+    {
+      "month": "2025-11",
+      "domestic": 3426556,
+      "international": 1461956,
+      "total": 4888512
+    },
+    {
+      "month": "2025-12",
+      "domestic": 3279181,
+      "international": 1566177,
+      "total": 4845358
+    },
+    {
+      "month": "2026-01",
+      "domestic": 3495873,
+      "international": 1585279,
+      "total": 5081152
+    },
+    {
+      "month": "2026-02",
+      "domestic": 3228093,
+      "international": 1335390,
+      "total": 4563483
+    },
+    {
+      "month": "2026-03",
+      "domestic": 3191302,
+      "international": 1146273,
+      "total": 4337575
+    },
+    {
+      "month": "2026-04",
+      "domestic": 2893286,
+      "international": 1153949,
+      "total": 4047235
+    },
+    {
+      "month": "2026-05",
+      "domestic": 3307811,
+      "international": 1265798,
+      "total": 4573609
+    },
+    {
+      "month": "2026-06",
+      "domestic": 2913815,
+      "international": 1269958,
+      "total": 4183773
+    },
+    {
+      "month": "2026-07",
+      "domestic": 2614261,
+      "international": 1280959,
+      "total": 3895220
+    },
+    {
+      "month": "2026-08",
+      "domestic": 2784261,
+      "international": 1266182,
+      "total": 4050443
+    },
+    {
+      "month": "2026-09",
+      "domestic": 2777538,
+      "international": 1222093,
+      "total": 3999631
+    },
+    {
+      "month": "2026-10",
+      "domestic": 2911333,
+      "international": 1289564,
+      "total": 4200897
+    }
+  ],
+  "forecast": [
+    {
+      "month": "2026-11",
+      "domestic": 2987230,
+      "international": 1403249,
+      "total": 4390479,
+      "low": 4140467,
+      "high": 4640491
+    },
+    {
+      "month": "2026-12",
+      "domestic": 3128901,
+      "international": 1519569,
+      "total": 4648470,
+      "low": 4383767,
+      "high": 4913173
+    },
+    {
+      "month": "2027-01",
+      "domestic": 3020977,
+      "international": 1396653,
+      "total": 4417630,
+      "low": 4166072,
+      "high": 4669188
+    },
+    {
+      "month": "2027-02",
+      "domestic": 2771920,
+      "international": 1213410,
+      "total": 3985330,
+      "low": 3691113,
+      "high": 4279547
+    },
+    {
+      "month": "2027-03",
+      "domestic": 2831392,
+      "international": 1269175,
+      "total": 4100567,
+      "low": 3797843,
+      "high": 4403291
+    },
+    {
+      "month": "2027-04",
+      "domestic": 2772298,
+      "international": 1204656,
+      "total": 3976954,
+      "low": 3683356,
+      "high": 4270552
+    },
+    {
+      "month": "2027-05",
+      "domestic": 2937485,
+      "international": 1319759,
+      "total": 4257244,
+      "low": 3996801,
+      "high": 4517687
+    },
+    {
+      "month": "2027-06",
+      "domestic": 2766717,
+      "international": 1259073,
+      "total": 4025790,
+      "low": 3779506,
+      "high": 4272074
+    },
+    {
+      "month": "2027-07",
+      "domestic": 2775284,
+      "international": 1302877,
+      "total": 4078161,
+      "low": 3828673,
+      "high": 4327649
+    },
+    {
+      "month": "2027-08",
+      "domestic": 2853493,
+      "international": 1278122,
+      "total": 4131615,
+      "low": 3878857,
+      "high": 4384373
+    },
+    {
+      "month": "2027-09",
+      "domestic": 2777538,
+      "international": 1218418,
+      "total": 3995956,
+      "low": 3660792,
+      "high": 4331120
+    },
+    {
+      "month": "2027-10",
+      "domestic": 2825888,
+      "international": 1289564,
+      "total": 4115452,
+      "low": 3770266,
+      "high": 4460638
+    },
+    {
+      "month": "2027-11",
+      "domestic": 2987230,
+      "international": 1403249,
+      "total": 4390479,
+      "low": 4022224,
+      "high": 4758734
+    },
+    {
+      "month": "2027-12",
+      "domestic": 3128901,
+      "international": 1519569,
+      "total": 4648470,
+      "low": 4258576,
+      "high": 5038364
+    }
+  ],
+  "methods": {
+    "repeat": "Same month last year",
+    "daily": "Recent daily average",
+    "seasonal": "Seasonal daily rate",
+    "damped": "Damped seasonal trend"
+  },
+  "selected": "seasonal",
+  "metrics": {
+    "selection": {
+      "repeat": {
+        "n": 168,
+        "wape": 0.06968660507995046,
+        "bias": -0.06922484332242014,
+        "mae": 318401.125,
+        "rmse": 389701.8170284707
+      },
+      "daily": {
+        "n": 168,
+        "wape": 0.05319357927081788,
+        "bias": -0.025907754349998778,
+        "mae": 243043.77380952382,
+        "rmse": 295485.98363511177
+      },
+      "seasonal": {
+        "n": 168,
+        "wape": 0.04379388722107426,
+        "bias": -0.023827943948505133,
+        "mae": 200096.17261904763,
+        "rmse": 235317.47053854866
+      },
+      "damped": {
+        "n": 168,
+        "wape": 0.05831229423118178,
+        "bias": -0.0012080964701666427,
+        "mae": 266431.40476190473,
+        "rmse": 323497.36857802223
+      }
+    },
+    "fixed": {
+      "repeat": {
+        "n": 14,
+        "wape": 0.05386374347334387,
+        "bias": 0.04054603571102777,
+        "mae": 237367.7142857143,
+        "rmse": 293816.4131025164
+      },
+      "daily": {
+        "n": 14,
+        "wape": 0.07385249402176355,
+        "bias": 0.0027917941179845802,
+        "mae": 325454.5,
+        "rmse": 373086.6523498835
+      },
+      "seasonal": {
+        "n": 14,
+        "wape": 0.055822137424327484,
+        "bias": 0.027139018286145306,
+        "mae": 245998,
+        "rmse": 283823.2959456087
+      },
+      "damped": {
+        "n": 14,
+        "wape": 0.044087901325368356,
+        "bias": -0.019778524355409537,
+        "mae": 194287.35714285713,
+        "rmse": 249460.68401754214
+      }
+    },
+    "rolling": {
+      "repeat": {
+        "n": 14,
+        "wape": 0.05728639446551101,
+        "bias": 0.04396868670319491,
+        "mae": 252450.7142857143,
+        "rmse": 310141.08836486476
+      },
+      "daily": {
+        "n": 14,
+        "wape": 0.05386455390585355,
+        "bias": 0.010595562214213133,
+        "mae": 237371.2857142857,
+        "rmse": 318320.9272416754
+      },
+      "seasonal": {
+        "n": 14,
+        "wape": 0.04277193722480548,
+        "bias": 0.016117946587051506,
+        "mae": 188488.14285714287,
+        "rmse": 229394.7503054817
+      },
+      "damped": {
+        "n": 14,
+        "wape": 0.04275389699714008,
+        "bias": -0.001201109605291489,
+        "mae": 188408.64285714287,
+        "rmse": 219245.5666766312
+      }
+    },
+    "lagged": {
+      "repeat": {
+        "n": 14,
+        "wape": 0.05728639446551101,
+        "bias": 0.04396868670319491,
+        "mae": 252450.7142857143,
+        "rmse": 310141.08836486476
+      },
+      "daily": {
+        "n": 14,
+        "wape": 0.07092287775118335,
+        "bias": 0.018856900505405165,
+        "mae": 312544.21428571426,
+        "rmse": 379807.4628619649
+      },
+      "seasonal": {
+        "n": 14,
+        "wape": 0.049749793550422486,
+        "bias": 0.022108858202384188,
+        "mae": 219238.2857142857,
+        "rmse": 250458.29839744352
+      },
+      "damped": {
+        "n": 14,
+        "wape": 0.051427680601156794,
+        "bias": 0.00036320343353672164,
+        "mae": 226632.42857142858,
+        "rmse": 262201.56389503094
+      }
+    }
+  },
+  "holdout": {
+    "fixed": {
+      "repeat": [
+        {
+          "method": "repeat",
+          "origin": "2025-08",
+          "h": 1,
+          "month": "2025-09",
+          "actual": 4404133,
+          "forecast": 4393813,
+          "error": -10320,
+          "domestic_actual": 3125307,
+          "domestic_forecast": 3214742,
+          "international_actual": 1278826,
+          "international_forecast": 1179071
+        },
+        {
+          "method": "repeat",
+          "origin": "2025-08",
+          "h": 2,
+          "month": "2025-10",
+          "actual": 4624431,
+          "forecast": 4423589,
+          "error": -200842,
+          "domestic_actual": 3218840,
+          "domestic_forecast": 3169784,
+          "international_actual": 1405591,
+          "international_forecast": 1253805
+        },
+        {
+          "method": "repeat",
+          "origin": "2025-08",
+          "h": 3,
+          "month": "2025-11",
+          "actual": 4888512,
+          "forecast": 4775766,
+          "error": -112746,
+          "domestic_actual": 3426556,
+          "domestic_forecast": 3403020,
+          "international_actual": 1461956,
+          "international_forecast": 1372746
+        },
+        {
+          "method": "repeat",
+          "origin": "2025-08",
+          "h": 4,
+          "month": "2025-12",
+          "actual": 4845358,
+          "forecast": 5056428,
+          "error": 211070,
+          "domestic_actual": 3279181,
+          "domestic_forecast": 3553399,
+          "international_actual": 1566177,
+          "international_forecast": 1503029
+        },
+        {
+          "method": "repeat",
+          "origin": "2025-08",
+          "h": 5,
+          "month": "2026-01",
+          "actual": 5081152,
+          "forecast": 4994239,
+          "error": -86913,
+          "domestic_actual": 3495873,
+          "domestic_forecast": 3518811,
+          "international_actual": 1585279,
+          "international_forecast": 1475428
+        },
+        {
+          "method": "repeat",
+          "origin": "2025-08",
+          "h": 6,
+          "month": "2026-02",
+          "actual": 4563483,
+          "forecast": 4567735,
+          "error": 4252,
+          "domestic_actual": 3228093,
+          "domestic_forecast": 3270849,
+          "international_actual": 1335390,
+          "international_forecast": 1296886
+        },
+        {
+          "method": "repeat",
+          "origin": "2025-08",
+          "h": 7,
+          "month": "2026-03",
+          "actual": 4337575,
+          "forecast": 4622535,
+          "error": 284960,
+          "domestic_actual": 3191302,
+          "domestic_forecast": 3353704,
+          "international_actual": 1146273,
+          "international_forecast": 1268831
+        },
+        {
+          "method": "repeat",
+          "origin": "2025-08",
+          "h": 8,
+          "month": "2026-04",
+          "actual": 4047235,
+          "forecast": 4566333,
+          "error": 519098,
+          "domestic_actual": 2893286,
+          "domestic_forecast": 3292834,
+          "international_actual": 1153949,
+          "international_forecast": 1273499
+        },
+        {
+          "method": "repeat",
+          "origin": "2025-08",
+          "h": 9,
+          "month": "2026-05",
+          "actual": 4573609,
+          "forecast": 4618021,
+          "error": 44412,
+          "domestic_actual": 3307811,
+          "domestic_forecast": 3275437,
+          "international_actual": 1265798,
+          "international_forecast": 1342584
+        },
+        {
+          "method": "repeat",
+          "origin": "2025-08",
+          "h": 10,
+          "month": "2026-06",
+          "actual": 4183773,
+          "forecast": 4432566,
+          "error": 248793,
+          "domestic_actual": 2913815,
+          "domestic_forecast": 3152371,
+          "international_actual": 1269958,
+          "international_forecast": 1280195
+        },
+        {
+          "method": "repeat",
+          "origin": "2025-08",
+          "h": 11,
+          "month": "2026-07",
+          "actual": 3895220,
+          "forecast": 4406576,
+          "error": 511356,
+          "domestic_actual": 2614261,
+          "domestic_forecast": 3062130,
+          "international_actual": 1280959,
+          "international_forecast": 1344446
+        },
+        {
+          "method": "repeat",
+          "origin": "2025-08",
+          "h": 12,
+          "month": "2026-08",
+          "actual": 4050443,
+          "forecast": 4521955,
+          "error": 471512,
+          "domestic_actual": 2784261,
+          "domestic_forecast": 3194908,
+          "international_actual": 1266182,
+          "international_forecast": 1327047
+        },
+        {
+          "method": "repeat",
+          "origin": "2025-08",
+          "h": 13,
+          "month": "2026-09",
+          "actual": 3999631,
+          "forecast": 4393813,
+          "error": 394182,
+          "domestic_actual": 2777538,
+          "domestic_forecast": 3214742,
+          "international_actual": 1222093,
+          "international_forecast": 1179071
+        },
+        {
+          "method": "repeat",
+          "origin": "2025-08",
+          "h": 14,
+          "month": "2026-10",
+          "actual": 4200897,
+          "forecast": 4423589,
+          "error": 222692,
+          "domestic_actual": 2911333,
+          "domestic_forecast": 3169784,
+          "international_actual": 1289564,
+          "international_forecast": 1253805
+        }
+      ],
+      "daily": [
+        {
+          "method": "daily",
+          "origin": "2025-08",
+          "h": 1,
+          "month": "2025-09",
+          "actual": 4404133,
+          "forecast": 4356880,
+          "error": -47253,
+          "domestic_actual": 3125307,
+          "domestic_forecast": 3068286,
+          "international_actual": 1278826,
+          "international_forecast": 1288594
+        },
+        {
+          "method": "daily",
+          "origin": "2025-08",
+          "h": 2,
+          "month": "2025-10",
+          "actual": 4624431,
+          "forecast": 4502109,
+          "error": -122322,
+          "domestic_actual": 3218840,
+          "domestic_forecast": 3170562,
+          "international_actual": 1405591,
+          "international_forecast": 1331547
+        },
+        {
+          "method": "daily",
+          "origin": "2025-08",
+          "h": 3,
+          "month": "2025-11",
+          "actual": 4888512,
+          "forecast": 4356880,
+          "error": -531632,
+          "domestic_actual": 3426556,
+          "domestic_forecast": 3068286,
+          "international_actual": 1461956,
+          "international_forecast": 1288594
+        },
+        {
+          "method": "daily",
+          "origin": "2025-08",
+          "h": 4,
+          "month": "2025-12",
+          "actual": 4845358,
+          "forecast": 4502109,
+          "error": -343249,
+          "domestic_actual": 3279181,
+          "domestic_forecast": 3170562,
+          "international_actual": 1566177,
+          "international_forecast": 1331547
+        },
+        {
+          "method": "daily",
+          "origin": "2025-08",
+          "h": 5,
+          "month": "2026-01",
+          "actual": 5081152,
+          "forecast": 4502109,
+          "error": -579043,
+          "domestic_actual": 3495873,
+          "domestic_forecast": 3170562,
+          "international_actual": 1585279,
+          "international_forecast": 1331547
+        },
+        {
+          "method": "daily",
+          "origin": "2025-08",
+          "h": 6,
+          "month": "2026-02",
+          "actual": 4563483,
+          "forecast": 4066421,
+          "error": -497062,
+          "domestic_actual": 3228093,
+          "domestic_forecast": 2863733,
+          "international_actual": 1335390,
+          "international_forecast": 1202688
+        },
+        {
+          "method": "daily",
+          "origin": "2025-08",
+          "h": 7,
+          "month": "2026-03",
+          "actual": 4337575,
+          "forecast": 4502109,
+          "error": 164534,
+          "domestic_actual": 3191302,
+          "domestic_forecast": 3170562,
+          "international_actual": 1146273,
+          "international_forecast": 1331547
+        },
+        {
+          "method": "daily",
+          "origin": "2025-08",
+          "h": 8,
+          "month": "2026-04",
+          "actual": 4047235,
+          "forecast": 4356880,
+          "error": 309645,
+          "domestic_actual": 2893286,
+          "domestic_forecast": 3068286,
+          "international_actual": 1153949,
+          "international_forecast": 1288594
+        },
+        {
+          "method": "daily",
+          "origin": "2025-08",
+          "h": 9,
+          "month": "2026-05",
+          "actual": 4573609,
+          "forecast": 4502109,
+          "error": -71500,
+          "domestic_actual": 3307811,
+          "domestic_forecast": 3170562,
+          "international_actual": 1265798,
+          "international_forecast": 1331547
+        },
+        {
+          "method": "daily",
+          "origin": "2025-08",
+          "h": 10,
+          "month": "2026-06",
+          "actual": 4183773,
+          "forecast": 4356880,
+          "error": 173107,
+          "domestic_actual": 2913815,
+          "domestic_forecast": 3068286,
+          "international_actual": 1269958,
+          "international_forecast": 1288594
+        },
+        {
+          "method": "daily",
+          "origin": "2025-08",
+          "h": 11,
+          "month": "2026-07",
+          "actual": 3895220,
+          "forecast": 4502109,
+          "error": 606889,
+          "domestic_actual": 2614261,
+          "domestic_forecast": 3170562,
+          "international_actual": 1280959,
+          "international_forecast": 1331547
+        },
+        {
+          "method": "daily",
+          "origin": "2025-08",
+          "h": 12,
+          "month": "2026-08",
+          "actual": 4050443,
+          "forecast": 4502109,
+          "error": 451666,
+          "domestic_actual": 2784261,
+          "domestic_forecast": 3170562,
+          "international_actual": 1266182,
+          "international_forecast": 1331547
+        },
+        {
+          "method": "daily",
+          "origin": "2025-08",
+          "h": 13,
+          "month": "2026-09",
+          "actual": 3999631,
+          "forecast": 4356880,
+          "error": 357249,
+          "domestic_actual": 2777538,
+          "domestic_forecast": 3068286,
+          "international_actual": 1222093,
+          "international_forecast": 1288594
+        },
+        {
+          "method": "daily",
+          "origin": "2025-08",
+          "h": 14,
+          "month": "2026-10",
+          "actual": 4200897,
+          "forecast": 4502109,
+          "error": 301212,
+          "domestic_actual": 2911333,
+          "domestic_forecast": 3170562,
+          "international_actual": 1289564,
+          "international_forecast": 1331547
+        }
+      ],
+      "seasonal": [
+        {
+          "method": "seasonal",
+          "origin": "2025-08",
+          "h": 1,
+          "month": "2025-09",
+          "actual": 4404133,
+          "forecast": 4365817,
+          "error": -38316,
+          "domestic_actual": 3125307,
+          "domestic_forecast": 3129762,
+          "international_actual": 1278826,
+          "international_forecast": 1236055
+        },
+        {
+          "method": "seasonal",
+          "origin": "2025-08",
+          "h": 2,
+          "month": "2025-10",
+          "actual": 4624431,
+          "forecast": 4470654,
+          "error": -153777,
+          "domestic_actual": 3218840,
+          "domestic_forecast": 3156253,
+          "international_actual": 1405591,
+          "international_forecast": 1314401
+        },
+        {
+          "method": "seasonal",
+          "origin": "2025-08",
+          "h": 3,
+          "month": "2025-11",
+          "actual": 4888512,
+          "forecast": 4750171,
+          "error": -138341,
+          "domestic_actual": 3426556,
+          "domestic_forecast": 3313063,
+          "international_actual": 1461956,
+          "international_forecast": 1437108
+        },
+        {
+          "method": "seasonal",
+          "origin": "2025-08",
+          "h": 4,
+          "month": "2025-12",
+          "actual": 4845358,
+          "forecast": 5087701,
+          "error": 242343,
+          "domestic_actual": 3279181,
+          "domestic_forecast": 3517800,
+          "international_actual": 1566177,
+          "international_forecast": 1569901
+        },
+        {
+          "method": "seasonal",
+          "origin": "2025-08",
+          "h": 5,
+          "month": "2026-01",
+          "actual": 5081152,
+          "forecast": 4790212,
+          "error": -290940,
+          "domestic_actual": 3495873,
+          "domestic_forecast": 3362535,
+          "international_actual": 1585279,
+          "international_forecast": 1427677
+        },
+        {
+          "method": "seasonal",
+          "origin": "2025-08",
+          "h": 6,
+          "month": "2026-02",
+          "actual": 4563483,
+          "forecast": 4300048,
+          "error": -263435,
+          "domestic_actual": 3228093,
+          "domestic_forecast": 3071463,
+          "international_actual": 1335390,
+          "international_forecast": 1228585
+        },
+        {
+          "method": "seasonal",
+          "origin": "2025-08",
+          "h": 7,
+          "month": "2026-03",
+          "actual": 4337575,
+          "forecast": 4438116,
+          "error": 100541,
+          "domestic_actual": 3191302,
+          "domestic_forecast": 3131533,
+          "international_actual": 1146273,
+          "international_forecast": 1306583
+        },
+        {
+          "method": "seasonal",
+          "origin": "2025-08",
+          "h": 8,
+          "month": "2026-04",
+          "actual": 4047235,
+          "forecast": 4275737,
+          "error": 228502,
+          "domestic_actual": 2893286,
+          "domestic_forecast": 3062636,
+          "international_actual": 1153949,
+          "international_forecast": 1213101
+        },
+        {
+          "method": "seasonal",
+          "origin": "2025-08",
+          "h": 9,
+          "month": "2026-05",
+          "actual": 4573609,
+          "forecast": 4680026,
+          "error": 106417,
+          "domestic_actual": 3307811,
+          "domestic_forecast": 3308556,
+          "international_actual": 1265798,
+          "international_forecast": 1371470
+        },
+        {
+          "method": "seasonal",
+          "origin": "2025-08",
+          "h": 10,
+          "month": "2026-06",
+          "actual": 4183773,
+          "forecast": 4390667,
+          "error": 206894,
+          "domestic_actual": 2913815,
+          "domestic_forecast": 3088278,
+          "international_actual": 1269958,
+          "international_forecast": 1302389
+        },
+        {
+          "method": "seasonal",
+          "origin": "2025-08",
+          "h": 11,
+          "month": "2026-07",
+          "actual": 3895220,
+          "forecast": 4478411,
+          "error": 583191,
+          "domestic_actual": 2614261,
+          "domestic_forecast": 3133965,
+          "international_actual": 1280959,
+          "international_forecast": 1344446
+        },
+        {
+          "method": "seasonal",
+          "origin": "2025-08",
+          "h": 12,
+          "month": "2026-08",
+          "actual": 4050443,
+          "forecast": 4505775,
+          "error": 455332,
+          "domestic_actual": 2784261,
+          "domestic_forecast": 3194908,
+          "international_actual": 1266182,
+          "international_forecast": 1310867
+        },
+        {
+          "method": "seasonal",
+          "origin": "2025-08",
+          "h": 13,
+          "month": "2026-09",
+          "actual": 3999631,
+          "forecast": 4365817,
+          "error": 366186,
+          "domestic_actual": 2777538,
+          "domestic_forecast": 3129762,
+          "international_actual": 1222093,
+          "international_forecast": 1236055
+        },
+        {
+          "method": "seasonal",
+          "origin": "2025-08",
+          "h": 14,
+          "month": "2026-10",
+          "actual": 4200897,
+          "forecast": 4470654,
+          "error": 269757,
+          "domestic_actual": 2911333,
+          "domestic_forecast": 3156253,
+          "international_actual": 1289564,
+          "international_forecast": 1314401
+        }
+      ],
+      "damped": [
+        {
+          "method": "damped",
+          "origin": "2025-08",
+          "h": 1,
+          "month": "2025-09",
+          "actual": 4404133,
+          "forecast": 4264173,
+          "error": -139960,
+          "domestic_actual": 3125307,
+          "domestic_forecast": 3021809,
+          "international_actual": 1278826,
+          "international_forecast": 1242364
+        },
+        {
+          "method": "damped",
+          "origin": "2025-08",
+          "h": 2,
+          "month": "2025-10",
+          "actual": 4624431,
+          "forecast": 4336896,
+          "error": -287535,
+          "domestic_actual": 3218840,
+          "domestic_forecast": 3014184,
+          "international_actual": 1405591,
+          "international_forecast": 1322712
+        },
+        {
+          "method": "damped",
+          "origin": "2025-08",
+          "h": 3,
+          "month": "2025-11",
+          "actual": 4888512,
+          "forecast": 4583927,
+          "error": -304585,
+          "domestic_actual": 3426556,
+          "domestic_forecast": 3136329,
+          "international_actual": 1461956,
+          "international_forecast": 1447598
+        },
+        {
+          "method": "damped",
+          "origin": "2025-08",
+          "h": 4,
+          "month": "2025-12",
+          "actual": 4845358,
+          "forecast": 4889465,
+          "error": 44107,
+          "domestic_actual": 3279181,
+          "domestic_forecast": 3306878,
+          "international_actual": 1566177,
+          "international_forecast": 1582587
+        },
+        {
+          "method": "damped",
+          "origin": "2025-08",
+          "h": 5,
+          "month": "2026-01",
+          "actual": 5081152,
+          "forecast": 4583350,
+          "error": -497802,
+          "domestic_actual": 3495873,
+          "domestic_forecast": 3143243,
+          "international_actual": 1585279,
+          "international_forecast": 1440107
+        },
+        {
+          "method": "damped",
+          "origin": "2025-08",
+          "h": 6,
+          "month": "2026-02",
+          "actual": 4563483,
+          "forecast": 4098195,
+          "error": -465288,
+          "domestic_actual": 3228093,
+          "domestic_forecast": 2858299,
+          "international_actual": 1335390,
+          "international_forecast": 1239896
+        },
+        {
+          "method": "damped",
+          "origin": "2025-08",
+          "h": 7,
+          "month": "2026-03",
+          "actual": 4337575,
+          "forecast": 4222894,
+          "error": -114681,
+          "domestic_actual": 3191302,
+          "domestic_forecast": 2903758,
+          "international_actual": 1146273,
+          "international_forecast": 1319136
+        },
+        {
+          "method": "damped",
+          "origin": "2025-08",
+          "h": 8,
+          "month": "2026-04",
+          "actual": 4047235,
+          "forecast": 4056874,
+          "error": 9639,
+          "domestic_actual": 2893286,
+          "domestic_forecast": 2831729,
+          "international_actual": 1153949,
+          "international_forecast": 1225145
+        },
+        {
+          "method": "damped",
+          "origin": "2025-08",
+          "h": 9,
+          "month": "2026-05",
+          "actual": 4573609,
+          "forecast": 4437525,
+          "error": -136084,
+          "domestic_actual": 3307811,
+          "domestic_forecast": 3052087,
+          "international_actual": 1265798,
+          "international_forecast": 1385438
+        },
+        {
+          "method": "damped",
+          "origin": "2025-08",
+          "h": 10,
+          "month": "2026-06",
+          "actual": 4183773,
+          "forecast": 4159574,
+          "error": -24199,
+          "domestic_actual": 2913815,
+          "domestic_forecast": 2843653,
+          "international_actual": 1269958,
+          "international_forecast": 1315921
+        },
+        {
+          "method": "damped",
+          "origin": "2025-08",
+          "h": 11,
+          "month": "2026-07",
+          "actual": 3895220,
+          "forecast": 4240118,
+          "error": 344898,
+          "domestic_actual": 2614261,
+          "domestic_forecast": 2881482,
+          "international_actual": 1280959,
+          "international_forecast": 1358636
+        },
+        {
+          "method": "damped",
+          "origin": "2025-08",
+          "h": 12,
+          "month": "2026-08",
+          "actual": 4050443,
+          "forecast": 4258938,
+          "error": 208495,
+          "domestic_actual": 2784261,
+          "domestic_forecast": 2934062,
+          "international_actual": 1266182,
+          "international_forecast": 1324876
+        },
+        {
+          "method": "damped",
+          "origin": "2025-08",
+          "h": 13,
+          "month": "2026-09",
+          "actual": 3999631,
+          "forecast": 4120925,
+          "error": 121294,
+          "domestic_actual": 2777538,
+          "domestic_forecast": 2871531,
+          "international_actual": 1222093,
+          "international_forecast": 1249394
+        },
+        {
+          "method": "damped",
+          "origin": "2025-08",
+          "h": 14,
+          "month": "2026-10",
+          "actual": 4200897,
+          "forecast": 4222353,
+          "error": 21456,
+          "domestic_actual": 2911333,
+          "domestic_forecast": 2893657,
+          "international_actual": 1289564,
+          "international_forecast": 1328696
+        }
+      ]
+    },
+    "rolling": {
+      "repeat": [
+        {
+          "method": "repeat",
+          "origin": "2025-08",
+          "h": 1,
+          "month": "2025-09",
+          "actual": 4404133,
+          "forecast": 4393813,
+          "error": -10320,
+          "domestic_actual": 3125307,
+          "domestic_forecast": 3214742,
+          "international_actual": 1278826,
+          "international_forecast": 1179071
+        },
+        {
+          "method": "repeat",
+          "origin": "2025-09",
+          "h": 1,
+          "month": "2025-10",
+          "actual": 4624431,
+          "forecast": 4423589,
+          "error": -200842,
+          "domestic_actual": 3218840,
+          "domestic_forecast": 3169784,
+          "international_actual": 1405591,
+          "international_forecast": 1253805
+        },
+        {
+          "method": "repeat",
+          "origin": "2025-10",
+          "h": 1,
+          "month": "2025-11",
+          "actual": 4888512,
+          "forecast": 4775766,
+          "error": -112746,
+          "domestic_actual": 3426556,
+          "domestic_forecast": 3403020,
+          "international_actual": 1461956,
+          "international_forecast": 1372746
+        },
+        {
+          "method": "repeat",
+          "origin": "2025-11",
+          "h": 1,
+          "month": "2025-12",
+          "actual": 4845358,
+          "forecast": 5056428,
+          "error": 211070,
+          "domestic_actual": 3279181,
+          "domestic_forecast": 3553399,
+          "international_actual": 1566177,
+          "international_forecast": 1503029
+        },
+        {
+          "method": "repeat",
+          "origin": "2025-12",
+          "h": 1,
+          "month": "2026-01",
+          "actual": 5081152,
+          "forecast": 4994239,
+          "error": -86913,
+          "domestic_actual": 3495873,
+          "domestic_forecast": 3518811,
+          "international_actual": 1585279,
+          "international_forecast": 1475428
+        },
+        {
+          "method": "repeat",
+          "origin": "2026-01",
+          "h": 1,
+          "month": "2026-02",
+          "actual": 4563483,
+          "forecast": 4567735,
+          "error": 4252,
+          "domestic_actual": 3228093,
+          "domestic_forecast": 3270849,
+          "international_actual": 1335390,
+          "international_forecast": 1296886
+        },
+        {
+          "method": "repeat",
+          "origin": "2026-02",
+          "h": 1,
+          "month": "2026-03",
+          "actual": 4337575,
+          "forecast": 4622535,
+          "error": 284960,
+          "domestic_actual": 3191302,
+          "domestic_forecast": 3353704,
+          "international_actual": 1146273,
+          "international_forecast": 1268831
+        },
+        {
+          "method": "repeat",
+          "origin": "2026-03",
+          "h": 1,
+          "month": "2026-04",
+          "actual": 4047235,
+          "forecast": 4566333,
+          "error": 519098,
+          "domestic_actual": 2893286,
+          "domestic_forecast": 3292834,
+          "international_actual": 1153949,
+          "international_forecast": 1273499
+        },
+        {
+          "method": "repeat",
+          "origin": "2026-04",
+          "h": 1,
+          "month": "2026-05",
+          "actual": 4573609,
+          "forecast": 4618021,
+          "error": 44412,
+          "domestic_actual": 3307811,
+          "domestic_forecast": 3275437,
+          "international_actual": 1265798,
+          "international_forecast": 1342584
+        },
+        {
+          "method": "repeat",
+          "origin": "2026-05",
+          "h": 1,
+          "month": "2026-06",
+          "actual": 4183773,
+          "forecast": 4432566,
+          "error": 248793,
+          "domestic_actual": 2913815,
+          "domestic_forecast": 3152371,
+          "international_actual": 1269958,
+          "international_forecast": 1280195
+        },
+        {
+          "method": "repeat",
+          "origin": "2026-06",
+          "h": 1,
+          "month": "2026-07",
+          "actual": 3895220,
+          "forecast": 4406576,
+          "error": 511356,
+          "domestic_actual": 2614261,
+          "domestic_forecast": 3062130,
+          "international_actual": 1280959,
+          "international_forecast": 1344446
+        },
+        {
+          "method": "repeat",
+          "origin": "2026-07",
+          "h": 1,
+          "month": "2026-08",
+          "actual": 4050443,
+          "forecast": 4521955,
+          "error": 471512,
+          "domestic_actual": 2784261,
+          "domestic_forecast": 3194908,
+          "international_actual": 1266182,
+          "international_forecast": 1327047
+        },
+        {
+          "method": "repeat",
+          "origin": "2026-08",
+          "h": 1,
+          "month": "2026-09",
+          "actual": 3999631,
+          "forecast": 4404133,
+          "error": 404502,
+          "domestic_actual": 2777538,
+          "domestic_forecast": 3125307,
+          "international_actual": 1222093,
+          "international_forecast": 1278826
+        },
+        {
+          "method": "repeat",
+          "origin": "2026-09",
+          "h": 1,
+          "month": "2026-10",
+          "actual": 4200897,
+          "forecast": 4624431,
+          "error": 423534,
+          "domestic_actual": 2911333,
+          "domestic_forecast": 3218840,
+          "international_actual": 1289564,
+          "international_forecast": 1405591
+        }
+      ],
+      "daily": [
+        {
+          "method": "daily",
+          "origin": "2025-08",
+          "h": 1,
+          "month": "2025-09",
+          "actual": 4404133,
+          "forecast": 4356880,
+          "error": -47253,
+          "domestic_actual": 3125307,
+          "domestic_forecast": 3068286,
+          "international_actual": 1278826,
+          "international_forecast": 1288594
+        },
+        {
+          "method": "daily",
+          "origin": "2025-09",
+          "h": 1,
+          "month": "2025-10",
+          "actual": 4624431,
+          "forecast": 4492528,
+          "error": -131903,
+          "domestic_actual": 3218840,
+          "domestic_forecast": 3161442,
+          "international_actual": 1405591,
+          "international_forecast": 1331086
+        },
+        {
+          "method": "daily",
+          "origin": "2025-10",
+          "h": 1,
+          "month": "2025-11",
+          "actual": 4888512,
+          "forecast": 4418647,
+          "error": -469865,
+          "domestic_actual": 3426556,
+          "domestic_forecast": 3110561,
+          "international_actual": 1461956,
+          "international_forecast": 1308086
+        },
+        {
+          "method": "daily",
+          "origin": "2025-11",
+          "h": 1,
+          "month": "2025-12",
+          "actual": 4845358,
+          "forecast": 4740982,
+          "error": -104376,
+          "domestic_actual": 3279181,
+          "domestic_forecast": 3328481,
+          "international_actual": 1566177,
+          "international_forecast": 1412501
+        },
+        {
+          "method": "daily",
+          "origin": "2025-12",
+          "h": 1,
+          "month": "2026-01",
+          "actual": 5081152,
+          "forecast": 4838123,
+          "error": -243029,
+          "domestic_actual": 3495873,
+          "domestic_forecast": 3344151,
+          "international_actual": 1585279,
+          "international_forecast": 1493972
+        },
+        {
+          "method": "daily",
+          "origin": "2026-01",
+          "h": 1,
+          "month": "2026-02",
+          "actual": 4563483,
+          "forecast": 4508920,
+          "error": -54563,
+          "domestic_actual": 3228093,
+          "domestic_forecast": 3104838,
+          "international_actual": 1335390,
+          "international_forecast": 1404082
+        },
+        {
+          "method": "daily",
+          "origin": "2026-02",
+          "h": 1,
+          "month": "2026-03",
+          "actual": 4337575,
+          "forecast": 4990997,
+          "error": 653422,
+          "domestic_actual": 3191302,
+          "domestic_forecast": 3445528,
+          "international_actual": 1146273,
+          "international_forecast": 1545469
+        },
+        {
+          "method": "daily",
+          "origin": "2026-03",
+          "h": 1,
+          "month": "2026-04",
+          "actual": 4047235,
+          "forecast": 4660736,
+          "error": 613501,
+          "domestic_actual": 2893286,
+          "domestic_forecast": 3305089,
+          "international_actual": 1153949,
+          "international_forecast": 1355647
+        },
+        {
+          "method": "daily",
+          "origin": "2026-04",
+          "h": 1,
+          "month": "2026-05",
+          "actual": 4573609,
+          "forecast": 4510080,
+          "error": -63529,
+          "domestic_actual": 3307811,
+          "domestic_forecast": 3243743,
+          "international_actual": 1265798,
+          "international_forecast": 1266337
+        },
+        {
+          "method": "daily",
+          "origin": "2026-05",
+          "h": 1,
+          "month": "2026-06",
+          "actual": 4183773,
+          "forecast": 4225572,
+          "error": 41799,
+          "domestic_actual": 2913815,
+          "domestic_forecast": 3062739,
+          "international_actual": 1269958,
+          "international_forecast": 1162833
+        },
+        {
+          "method": "daily",
+          "origin": "2026-06",
+          "h": 1,
+          "month": "2026-07",
+          "actual": 3895220,
+          "forecast": 4362012,
+          "error": 466792,
+          "domestic_actual": 2614261,
+          "domestic_forecast": 3105080,
+          "international_actual": 1280959,
+          "international_forecast": 1256932
+        },
+        {
+          "method": "daily",
+          "origin": "2026-07",
+          "h": 1,
+          "month": "2026-08",
+          "actual": 4050443,
+          "forecast": 4263377,
+          "error": 212934,
+          "domestic_actual": 2784261,
+          "domestic_forecast": 2977310,
+          "international_actual": 1266182,
+          "international_forecast": 1286067
+        },
+        {
+          "method": "daily",
+          "origin": "2026-08",
+          "h": 1,
+          "month": "2026-09",
+          "actual": 3999631,
+          "forecast": 3955251,
+          "error": -44380,
+          "domestic_actual": 2777538,
+          "domestic_forecast": 2710545,
+          "international_actual": 1222093,
+          "international_forecast": 1244706
+        },
+        {
+          "method": "daily",
+          "origin": "2026-09",
+          "h": 1,
+          "month": "2026-10",
+          "actual": 4200897,
+          "forecast": 4025045,
+          "error": -175852,
+          "domestic_actual": 2911333,
+          "domestic_forecast": 2754977,
+          "international_actual": 1289564,
+          "international_forecast": 1270068
+        }
+      ],
+      "seasonal": [
+        {
+          "method": "seasonal",
+          "origin": "2025-08",
+          "h": 1,
+          "month": "2025-09",
+          "actual": 4404133,
+          "forecast": 4365817,
+          "error": -38316,
+          "domestic_actual": 3125307,
+          "domestic_forecast": 3129762,
+          "international_actual": 1278826,
+          "international_forecast": 1236055
+        },
+        {
+          "method": "seasonal",
+          "origin": "2025-09",
+          "h": 1,
+          "month": "2025-10",
+          "actual": 4624431,
+          "forecast": 4482383,
+          "error": -142048,
+          "domestic_actual": 3218840,
+          "domestic_forecast": 3151759,
+          "international_actual": 1405591,
+          "international_forecast": 1330624
+        },
+        {
+          "method": "seasonal",
+          "origin": "2025-10",
+          "h": 1,
+          "month": "2025-11",
+          "actual": 4888512,
+          "forecast": 4799899,
+          "error": -88613,
+          "domestic_actual": 3426556,
+          "domestic_forecast": 3313063,
+          "international_actual": 1461956,
+          "international_forecast": 1486836
+        },
+        {
+          "method": "seasonal",
+          "origin": "2025-11",
+          "h": 1,
+          "month": "2025-12",
+          "actual": 4845358,
+          "forecast": 5211781,
+          "error": 366423,
+          "domestic_actual": 3279181,
+          "domestic_forecast": 3587557,
+          "international_actual": 1566177,
+          "international_forecast": 1624224
+        },
+        {
+          "method": "seasonal",
+          "origin": "2025-12",
+          "h": 1,
+          "month": "2026-01",
+          "actual": 5081152,
+          "forecast": 4896141,
+          "error": -185011,
+          "domestic_actual": 3495873,
+          "domestic_forecast": 3441057,
+          "international_actual": 1585279,
+          "international_forecast": 1455084
+        },
+        {
+          "method": "seasonal",
+          "origin": "2026-01",
+          "h": 1,
+          "month": "2026-02",
+          "actual": 4563483,
+          "forecast": 4443756,
+          "error": -119727,
+          "domestic_actual": 3228093,
+          "domestic_forecast": 3179581,
+          "international_actual": 1335390,
+          "international_forecast": 1264175
+        },
+        {
+          "method": "seasonal",
+          "origin": "2026-02",
+          "h": 1,
+          "month": "2026-03",
+          "actual": 4337575,
+          "forecast": 4673246,
+          "error": 335671,
+          "domestic_actual": 3191302,
+          "domestic_forecast": 3276486,
+          "international_actual": 1146273,
+          "international_forecast": 1396760
+        },
+        {
+          "method": "seasonal",
+          "origin": "2026-03",
+          "h": 1,
+          "month": "2026-04",
+          "actual": 4047235,
+          "forecast": 4533858,
+          "error": 486623,
+          "domestic_actual": 2893286,
+          "domestic_forecast": 3208102,
+          "international_actual": 1153949,
+          "international_forecast": 1325756
+        },
+        {
+          "method": "seasonal",
+          "origin": "2026-04",
+          "h": 1,
+          "month": "2026-05",
+          "actual": 4573609,
+          "forecast": 4575087,
+          "error": 1478,
+          "domestic_actual": 3307811,
+          "domestic_forecast": 3310880,
+          "international_actual": 1265798,
+          "international_forecast": 1264207
+        },
+        {
+          "method": "seasonal",
+          "origin": "2026-05",
+          "h": 1,
+          "month": "2026-06",
+          "actual": 4183773,
+          "forecast": 4321590,
+          "error": 137817,
+          "domestic_actual": 2913815,
+          "domestic_forecast": 3115514,
+          "international_actual": 1269958,
+          "international_forecast": 1206076
+        },
+        {
+          "method": "seasonal",
+          "origin": "2026-06",
+          "h": 1,
+          "month": "2026-07",
+          "actual": 3895220,
+          "forecast": 4172444,
+          "error": 277224,
+          "domestic_actual": 2614261,
+          "domestic_forecast": 2922838,
+          "international_actual": 1280959,
+          "international_forecast": 1249606
+        },
+        {
+          "method": "seasonal",
+          "origin": "2026-07",
+          "h": 1,
+          "month": "2026-08",
+          "actual": 4050443,
+          "forecast": 4261826,
+          "error": 211383,
+          "domestic_actual": 2784261,
+          "domestic_forecast": 3005205,
+          "international_actual": 1266182,
+          "international_forecast": 1256621
+        },
+        {
+          "method": "seasonal",
+          "origin": "2026-08",
+          "h": 1,
+          "month": "2026-09",
+          "actual": 3999631,
+          "forecast": 3917185,
+          "error": -82446,
+          "domestic_actual": 2777538,
+          "domestic_forecast": 2710149,
+          "international_actual": 1222093,
+          "international_forecast": 1207036
+        },
+        {
+          "method": "seasonal",
+          "origin": "2026-09",
+          "h": 1,
+          "month": "2026-10",
+          "actual": 4200897,
+          "forecast": 4034843,
+          "error": -166054,
+          "domestic_actual": 2911333,
+          "domestic_forecast": 2757326,
+          "international_actual": 1289564,
+          "international_forecast": 1277517
+        }
+      ],
+      "damped": [
+        {
+          "method": "damped",
+          "origin": "2025-08",
+          "h": 1,
+          "month": "2025-09",
+          "actual": 4404133,
+          "forecast": 4264173,
+          "error": -139960,
+          "domestic_actual": 3125307,
+          "domestic_forecast": 3021809,
+          "international_actual": 1278826,
+          "international_forecast": 1242364
+        },
+        {
+          "method": "damped",
+          "origin": "2025-09",
+          "h": 1,
+          "month": "2025-10",
+          "actual": 4624431,
+          "forecast": 4406500,
+          "error": -217931,
+          "domestic_actual": 3218840,
+          "domestic_forecast": 3074045,
+          "international_actual": 1405591,
+          "international_forecast": 1332455
+        },
+        {
+          "method": "damped",
+          "origin": "2025-10",
+          "h": 1,
+          "month": "2025-11",
+          "actual": 4888512,
+          "forecast": 4890309,
+          "error": 1797,
+          "domestic_actual": 3426556,
+          "domestic_forecast": 3349340,
+          "international_actual": 1461956,
+          "international_forecast": 1540969
+        },
+        {
+          "method": "damped",
+          "origin": "2025-11",
+          "h": 1,
+          "month": "2025-12",
+          "actual": 4845358,
+          "forecast": 5272321,
+          "error": 426963,
+          "domestic_actual": 3279181,
+          "domestic_forecast": 3611840,
+          "international_actual": 1566177,
+          "international_forecast": 1660481
+        },
+        {
+          "method": "damped",
+          "origin": "2025-12",
+          "h": 1,
+          "month": "2026-01",
+          "actual": 5081152,
+          "forecast": 4776743,
+          "error": -304409,
+          "domestic_actual": 3495873,
+          "domestic_forecast": 3308850,
+          "international_actual": 1585279,
+          "international_forecast": 1467893
+        },
+        {
+          "method": "damped",
+          "origin": "2026-01",
+          "h": 1,
+          "month": "2026-02",
+          "actual": 4563483,
+          "forecast": 4431728,
+          "error": -131755,
+          "domestic_actual": 3228093,
+          "domestic_forecast": 3098356,
+          "international_actual": 1335390,
+          "international_forecast": 1333372
+        },
+        {
+          "method": "damped",
+          "origin": "2026-02",
+          "h": 1,
+          "month": "2026-03",
+          "actual": 4337575,
+          "forecast": 4645702,
+          "error": 308127,
+          "domestic_actual": 3191302,
+          "domestic_forecast": 3237198,
+          "international_actual": 1146273,
+          "international_forecast": 1408504
+        },
+        {
+          "method": "damped",
+          "origin": "2026-03",
+          "h": 1,
+          "month": "2026-04",
+          "actual": 4047235,
+          "forecast": 4342941,
+          "error": 295706,
+          "domestic_actual": 2893286,
+          "domestic_forecast": 3159426,
+          "international_actual": 1153949,
+          "international_forecast": 1183515
+        },
+        {
+          "method": "damped",
+          "origin": "2026-04",
+          "h": 1,
+          "month": "2026-05",
+          "actual": 4573609,
+          "forecast": 4444284,
+          "error": -129325,
+          "domestic_actual": 3307811,
+          "domestic_forecast": 3195228,
+          "international_actual": 1265798,
+          "international_forecast": 1249056
+        },
+        {
+          "method": "damped",
+          "origin": "2026-05",
+          "h": 1,
+          "month": "2026-06",
+          "actual": 4183773,
+          "forecast": 4227198,
+          "error": 43425,
+          "domestic_actual": 2913815,
+          "domestic_forecast": 3075963,
+          "international_actual": 1269958,
+          "international_forecast": 1151235
+        },
+        {
+          "method": "damped",
+          "origin": "2026-06",
+          "h": 1,
+          "month": "2026-07",
+          "actual": 3895220,
+          "forecast": 4101011,
+          "error": 205791,
+          "domestic_actual": 2614261,
+          "domestic_forecast": 2900233,
+          "international_actual": 1280959,
+          "international_forecast": 1200778
+        },
+        {
+          "method": "damped",
+          "origin": "2026-07",
+          "h": 1,
+          "month": "2026-08",
+          "actual": 4050443,
+          "forecast": 3968626,
+          "error": -81817,
+          "domestic_actual": 2784261,
+          "domestic_forecast": 2738557,
+          "international_actual": 1266182,
+          "international_forecast": 1230069
+        },
+        {
+          "method": "damped",
+          "origin": "2026-08",
+          "h": 1,
+          "month": "2026-09",
+          "actual": 3999631,
+          "forecast": 3856004,
+          "error": -143627,
+          "domestic_actual": 2777538,
+          "domestic_forecast": 2610924,
+          "international_actual": 1222093,
+          "international_forecast": 1245080
+        },
+        {
+          "method": "damped",
+          "origin": "2026-09",
+          "h": 1,
+          "month": "2026-10",
+          "actual": 4200897,
+          "forecast": 3993809,
+          "error": -207088,
+          "domestic_actual": 2911333,
+          "domestic_forecast": 2688867,
+          "international_actual": 1289564,
+          "international_forecast": 1304942
+        }
+      ]
+    },
+    "lagged": {
+      "repeat": [
+        {
+          "method": "repeat",
+          "origin": "2025-07",
+          "h": 2,
+          "month": "2025-09",
+          "actual": 4404133,
+          "forecast": 4393813,
+          "error": -10320,
+          "domestic_actual": 3125307,
+          "domestic_forecast": 3214742,
+          "international_actual": 1278826,
+          "international_forecast": 1179071
+        },
+        {
+          "method": "repeat",
+          "origin": "2025-08",
+          "h": 2,
+          "month": "2025-10",
+          "actual": 4624431,
+          "forecast": 4423589,
+          "error": -200842,
+          "domestic_actual": 3218840,
+          "domestic_forecast": 3169784,
+          "international_actual": 1405591,
+          "international_forecast": 1253805
+        },
+        {
+          "method": "repeat",
+          "origin": "2025-09",
+          "h": 2,
+          "month": "2025-11",
+          "actual": 4888512,
+          "forecast": 4775766,
+          "error": -112746,
+          "domestic_actual": 3426556,
+          "domestic_forecast": 3403020,
+          "international_actual": 1461956,
+          "international_forecast": 1372746
+        },
+        {
+          "method": "repeat",
+          "origin": "2025-10",
+          "h": 2,
+          "month": "2025-12",
+          "actual": 4845358,
+          "forecast": 5056428,
+          "error": 211070,
+          "domestic_actual": 3279181,
+          "domestic_forecast": 3553399,
+          "international_actual": 1566177,
+          "international_forecast": 1503029
+        },
+        {
+          "method": "repeat",
+          "origin": "2025-11",
+          "h": 2,
+          "month": "2026-01",
+          "actual": 5081152,
+          "forecast": 4994239,
+          "error": -86913,
+          "domestic_actual": 3495873,
+          "domestic_forecast": 3518811,
+          "international_actual": 1585279,
+          "international_forecast": 1475428
+        },
+        {
+          "method": "repeat",
+          "origin": "2025-12",
+          "h": 2,
+          "month": "2026-02",
+          "actual": 4563483,
+          "forecast": 4567735,
+          "error": 4252,
+          "domestic_actual": 3228093,
+          "domestic_forecast": 3270849,
+          "international_actual": 1335390,
+          "international_forecast": 1296886
+        },
+        {
+          "method": "repeat",
+          "origin": "2026-01",
+          "h": 2,
+          "month": "2026-03",
+          "actual": 4337575,
+          "forecast": 4622535,
+          "error": 284960,
+          "domestic_actual": 3191302,
+          "domestic_forecast": 3353704,
+          "international_actual": 1146273,
+          "international_forecast": 1268831
+        },
+        {
+          "method": "repeat",
+          "origin": "2026-02",
+          "h": 2,
+          "month": "2026-04",
+          "actual": 4047235,
+          "forecast": 4566333,
+          "error": 519098,
+          "domestic_actual": 2893286,
+          "domestic_forecast": 3292834,
+          "international_actual": 1153949,
+          "international_forecast": 1273499
+        },
+        {
+          "method": "repeat",
+          "origin": "2026-03",
+          "h": 2,
+          "month": "2026-05",
+          "actual": 4573609,
+          "forecast": 4618021,
+          "error": 44412,
+          "domestic_actual": 3307811,
+          "domestic_forecast": 3275437,
+          "international_actual": 1265798,
+          "international_forecast": 1342584
+        },
+        {
+          "method": "repeat",
+          "origin": "2026-04",
+          "h": 2,
+          "month": "2026-06",
+          "actual": 4183773,
+          "forecast": 4432566,
+          "error": 248793,
+          "domestic_actual": 2913815,
+          "domestic_forecast": 3152371,
+          "international_actual": 1269958,
+          "international_forecast": 1280195
+        },
+        {
+          "method": "repeat",
+          "origin": "2026-05",
+          "h": 2,
+          "month": "2026-07",
+          "actual": 3895220,
+          "forecast": 4406576,
+          "error": 511356,
+          "domestic_actual": 2614261,
+          "domestic_forecast": 3062130,
+          "international_actual": 1280959,
+          "international_forecast": 1344446
+        },
+        {
+          "method": "repeat",
+          "origin": "2026-06",
+          "h": 2,
+          "month": "2026-08",
+          "actual": 4050443,
+          "forecast": 4521955,
+          "error": 471512,
+          "domestic_actual": 2784261,
+          "domestic_forecast": 3194908,
+          "international_actual": 1266182,
+          "international_forecast": 1327047
+        },
+        {
+          "method": "repeat",
+          "origin": "2026-07",
+          "h": 2,
+          "month": "2026-09",
+          "actual": 3999631,
+          "forecast": 4404133,
+          "error": 404502,
+          "domestic_actual": 2777538,
+          "domestic_forecast": 3125307,
+          "international_actual": 1222093,
+          "international_forecast": 1278826
+        },
+        {
+          "method": "repeat",
+          "origin": "2026-08",
+          "h": 2,
+          "month": "2026-10",
+          "actual": 4200897,
+          "forecast": 4624431,
+          "error": 423534,
+          "domestic_actual": 2911333,
+          "domestic_forecast": 3218840,
+          "international_actual": 1289564,
+          "international_forecast": 1405591
+        }
+      ],
+      "daily": [
+        {
+          "method": "daily",
+          "origin": "2025-07",
+          "h": 2,
+          "month": "2025-09",
+          "actual": 4404133,
+          "forecast": 4388205,
+          "error": -15928,
+          "domestic_actual": 3125307,
+          "domestic_forecast": 3094545,
+          "international_actual": 1278826,
+          "international_forecast": 1293660
+        },
+        {
+          "method": "daily",
+          "origin": "2025-08",
+          "h": 2,
+          "month": "2025-10",
+          "actual": 4624431,
+          "forecast": 4502109,
+          "error": -122322,
+          "domestic_actual": 3218840,
+          "domestic_forecast": 3170562,
+          "international_actual": 1405591,
+          "international_forecast": 1331547
+        },
+        {
+          "method": "daily",
+          "origin": "2025-09",
+          "h": 2,
+          "month": "2025-11",
+          "actual": 4888512,
+          "forecast": 4347608,
+          "error": -540904,
+          "domestic_actual": 3426556,
+          "domestic_forecast": 3059460,
+          "international_actual": 1461956,
+          "international_forecast": 1288148
+        },
+        {
+          "method": "daily",
+          "origin": "2025-10",
+          "h": 2,
+          "month": "2025-12",
+          "actual": 4845358,
+          "forecast": 4565936,
+          "error": -279422,
+          "domestic_actual": 3279181,
+          "domestic_forecast": 3214247,
+          "international_actual": 1566177,
+          "international_forecast": 1351689
+        },
+        {
+          "method": "daily",
+          "origin": "2025-11",
+          "h": 2,
+          "month": "2026-01",
+          "actual": 5081152,
+          "forecast": 4740982,
+          "error": -340170,
+          "domestic_actual": 3495873,
+          "domestic_forecast": 3328481,
+          "international_actual": 1585279,
+          "international_forecast": 1412501
+        },
+        {
+          "method": "daily",
+          "origin": "2025-12",
+          "h": 2,
+          "month": "2026-02",
+          "actual": 4563483,
+          "forecast": 4369917,
+          "error": -193566,
+          "domestic_actual": 3228093,
+          "domestic_forecast": 3020523,
+          "international_actual": 1335390,
+          "international_forecast": 1349394
+        },
+        {
+          "method": "daily",
+          "origin": "2026-01",
+          "h": 2,
+          "month": "2026-03",
+          "actual": 4337575,
+          "forecast": 4992018,
+          "error": 654443,
+          "domestic_actual": 3191302,
+          "domestic_forecast": 3437499,
+          "international_actual": 1146273,
+          "international_forecast": 1554519
+        },
+        {
+          "method": "daily",
+          "origin": "2026-02",
+          "h": 2,
+          "month": "2026-04",
+          "actual": 4047235,
+          "forecast": 4829997,
+          "error": 782762,
+          "domestic_actual": 2893286,
+          "domestic_forecast": 3334382,
+          "international_actual": 1153949,
+          "international_forecast": 1495615
+        },
+        {
+          "method": "daily",
+          "origin": "2026-03",
+          "h": 2,
+          "month": "2026-05",
+          "actual": 4573609,
+          "forecast": 4816095,
+          "error": 242486,
+          "domestic_actual": 3307811,
+          "domestic_forecast": 3415259,
+          "international_actual": 1265798,
+          "international_forecast": 1400836
+        },
+        {
+          "method": "daily",
+          "origin": "2026-04",
+          "h": 2,
+          "month": "2026-06",
+          "actual": 4183773,
+          "forecast": 4364593,
+          "error": 180820,
+          "domestic_actual": 2913815,
+          "domestic_forecast": 3139106,
+          "international_actual": 1269958,
+          "international_forecast": 1225487
+        },
+        {
+          "method": "daily",
+          "origin": "2026-05",
+          "h": 2,
+          "month": "2026-07",
+          "actual": 3895220,
+          "forecast": 4366424,
+          "error": 471204,
+          "domestic_actual": 2614261,
+          "domestic_forecast": 3164830,
+          "international_actual": 1280959,
+          "international_forecast": 1201594
+        },
+        {
+          "method": "daily",
+          "origin": "2026-06",
+          "h": 2,
+          "month": "2026-08",
+          "actual": 4050443,
+          "forecast": 4362012,
+          "error": 311569,
+          "domestic_actual": 2784261,
+          "domestic_forecast": 3105080,
+          "international_actual": 1266182,
+          "international_forecast": 1256932
+        },
+        {
+          "method": "daily",
+          "origin": "2026-07",
+          "h": 2,
+          "month": "2026-09",
+          "actual": 3999631,
+          "forecast": 4125849,
+          "error": 126218,
+          "domestic_actual": 2777538,
+          "domestic_forecast": 2881268,
+          "international_actual": 1222093,
+          "international_forecast": 1244581
+        },
+        {
+          "method": "daily",
+          "origin": "2026-08",
+          "h": 2,
+          "month": "2026-10",
+          "actual": 4200897,
+          "forecast": 4087092,
+          "error": -113805,
+          "domestic_actual": 2911333,
+          "domestic_forecast": 2800896,
+          "international_actual": 1289564,
+          "international_forecast": 1286196
+        }
+      ],
+      "seasonal": [
+        {
+          "method": "seasonal",
+          "origin": "2025-07",
+          "h": 2,
+          "month": "2025-09",
+          "actual": 4404133,
+          "forecast": 4313424,
+          "error": -90709,
+          "domestic_actual": 3125307,
+          "domestic_forecast": 3098433,
+          "international_actual": 1278826,
+          "international_forecast": 1214991
+        },
+        {
+          "method": "seasonal",
+          "origin": "2025-08",
+          "h": 2,
+          "month": "2025-10",
+          "actual": 4624431,
+          "forecast": 4470654,
+          "error": -153777,
+          "domestic_actual": 3218840,
+          "domestic_forecast": 3156253,
+          "international_actual": 1405591,
+          "international_forecast": 1314401
+        },
+        {
+          "method": "seasonal",
+          "origin": "2025-09",
+          "h": 2,
+          "month": "2025-11",
+          "actual": 4888512,
+          "forecast": 4763193,
+          "error": -125319,
+          "domestic_actual": 3426556,
+          "domestic_forecast": 3308347,
+          "international_actual": 1461956,
+          "international_forecast": 1454846
+        },
+        {
+          "method": "seasonal",
+          "origin": "2025-10",
+          "h": 2,
+          "month": "2025-12",
+          "actual": 4845358,
+          "forecast": 5142024,
+          "error": 296666,
+          "domestic_actual": 3279181,
+          "domestic_forecast": 3517800,
+          "international_actual": 1566177,
+          "international_forecast": 1624224
+        },
+        {
+          "method": "seasonal",
+          "origin": "2025-11",
+          "h": 2,
+          "month": "2026-01",
+          "actual": 5081152,
+          "forecast": 4906292,
+          "error": -174860,
+          "domestic_actual": 3495873,
+          "domestic_forecast": 3429213,
+          "international_actual": 1585279,
+          "international_forecast": 1477079
+        },
+        {
+          "method": "seasonal",
+          "origin": "2025-12",
+          "h": 2,
+          "month": "2026-02",
+          "actual": 4563483,
+          "forecast": 4421542,
+          "error": -141941,
+          "domestic_actual": 3228093,
+          "domestic_forecast": 3157367,
+          "international_actual": 1335390,
+          "international_forecast": 1264175
+        },
+        {
+          "method": "seasonal",
+          "origin": "2026-01",
+          "h": 2,
+          "month": "2026-03",
+          "actual": 4337575,
+          "forecast": 4570073,
+          "error": 232498,
+          "domestic_actual": 3191302,
+          "domestic_forecast": 3247800,
+          "international_actual": 1146273,
+          "international_forecast": 1322273
+        },
+        {
+          "method": "seasonal",
+          "origin": "2026-02",
+          "h": 2,
+          "month": "2026-04",
+          "actual": 4047235,
+          "forecast": 4533858,
+          "error": 486623,
+          "domestic_actual": 2893286,
+          "domestic_forecast": 3208102,
+          "international_actual": 1153949,
+          "international_forecast": 1325756
+        },
+        {
+          "method": "seasonal",
+          "origin": "2026-03",
+          "h": 2,
+          "month": "2026-05",
+          "actual": 4573609,
+          "forecast": 4851685,
+          "error": 278076,
+          "domestic_actual": 3307811,
+          "domestic_forecast": 3399256,
+          "international_actual": 1265798,
+          "international_forecast": 1452429
+        },
+        {
+          "method": "seasonal",
+          "origin": "2026-04",
+          "h": 2,
+          "month": "2026-06",
+          "actual": 4183773,
+          "forecast": 4324481,
+          "error": 140708,
+          "domestic_actual": 2913815,
+          "domestic_forecast": 3118405,
+          "international_actual": 1269958,
+          "international_forecast": 1206076
+        },
+        {
+          "method": "seasonal",
+          "origin": "2026-05",
+          "h": 2,
+          "month": "2026-07",
+          "actual": 3895220,
+          "forecast": 4373197,
+          "error": 477977,
+          "domestic_actual": 2614261,
+          "domestic_forecast": 3125162,
+          "international_actual": 1280959,
+          "international_forecast": 1248035
+        },
+        {
+          "method": "seasonal",
+          "origin": "2026-06",
+          "h": 2,
+          "month": "2026-08",
+          "actual": 4050443,
+          "forecast": 4231069,
+          "error": 180626,
+          "domestic_actual": 2784261,
+          "domestic_forecast": 3005205,
+          "international_actual": 1266182,
+          "international_forecast": 1225864
+        },
+        {
+          "method": "seasonal",
+          "origin": "2026-07",
+          "h": 2,
+          "month": "2026-09",
+          "actual": 3999631,
+          "forecast": 4123133,
+          "error": 123502,
+          "domestic_actual": 2777538,
+          "domestic_forecast": 2925212,
+          "international_actual": 1222093,
+          "international_forecast": 1197921
+        },
+        {
+          "method": "seasonal",
+          "origin": "2026-08",
+          "h": 2,
+          "month": "2026-10",
+          "actual": 4200897,
+          "forecast": 4034843,
+          "error": -166054,
+          "domestic_actual": 2911333,
+          "domestic_forecast": 2757326,
+          "international_actual": 1289564,
+          "international_forecast": 1277517
+        }
+      ],
+      "damped": [
+        {
+          "method": "damped",
+          "origin": "2025-07",
+          "h": 2,
+          "month": "2025-09",
+          "actual": 4404133,
+          "forecast": 4202212,
+          "error": -201921,
+          "domestic_actual": 3125307,
+          "domestic_forecast": 3000773,
+          "international_actual": 1278826,
+          "international_forecast": 1201439
+        },
+        {
+          "method": "damped",
+          "origin": "2025-08",
+          "h": 2,
+          "month": "2025-10",
+          "actual": 4624431,
+          "forecast": 4336896,
+          "error": -287535,
+          "domestic_actual": 3218840,
+          "domestic_forecast": 3014184,
+          "international_actual": 1405591,
+          "international_forecast": 1322712
+        },
+        {
+          "method": "damped",
+          "origin": "2025-09",
+          "h": 2,
+          "month": "2025-11",
+          "actual": 4888512,
+          "forecast": 4662297,
+          "error": -226215,
+          "domestic_actual": 3426556,
+          "domestic_forecast": 3204250,
+          "international_actual": 1461956,
+          "international_forecast": 1458047
+        },
+        {
+          "method": "damped",
+          "origin": "2025-10",
+          "h": 2,
+          "month": "2025-12",
+          "actual": 4845358,
+          "forecast": 5265373,
+          "error": 420015,
+          "domestic_actual": 3279181,
+          "domestic_forecast": 3563203,
+          "international_actual": 1566177,
+          "international_forecast": 1702170
+        },
+        {
+          "method": "damped",
+          "origin": "2025-11",
+          "h": 2,
+          "month": "2026-01",
+          "actual": 5081152,
+          "forecast": 4985601,
+          "error": -95551,
+          "domestic_actual": 3495873,
+          "domestic_forecast": 3464614,
+          "international_actual": 1585279,
+          "international_forecast": 1520987
+        },
+        {
+          "method": "damped",
+          "origin": "2025-12",
+          "h": 2,
+          "month": "2026-02",
+          "actual": 4563483,
+          "forecast": 4302787,
+          "error": -260696,
+          "domestic_actual": 3228093,
+          "domestic_forecast": 3026503,
+          "international_actual": 1335390,
+          "international_forecast": 1276284
+        },
+        {
+          "method": "damped",
+          "origin": "2026-01",
+          "h": 2,
+          "month": "2026-03",
+          "actual": 4337575,
+          "forecast": 4565946,
+          "error": 228371,
+          "domestic_actual": 3191302,
+          "domestic_forecast": 3162448,
+          "international_actual": 1146273,
+          "international_forecast": 1403498
+        },
+        {
+          "method": "damped",
+          "origin": "2026-02",
+          "h": 2,
+          "month": "2026-04",
+          "actual": 4047235,
+          "forecast": 4522554,
+          "error": 475319,
+          "domestic_actual": 2893286,
+          "domestic_forecast": 3177122,
+          "international_actual": 1153949,
+          "international_forecast": 1345432
+        },
+        {
+          "method": "damped",
+          "origin": "2026-03",
+          "h": 2,
+          "month": "2026-05",
+          "actual": 4573609,
+          "forecast": 4633900,
+          "error": 60291,
+          "domestic_actual": 3307811,
+          "domestic_forecast": 3353305,
+          "international_actual": 1265798,
+          "international_forecast": 1280595
+        },
+        {
+          "method": "damped",
+          "origin": "2026-04",
+          "h": 2,
+          "month": "2026-06",
+          "actual": 4183773,
+          "forecast": 4169174,
+          "error": -14599,
+          "domestic_actual": 2913815,
+          "domestic_forecast": 2995866,
+          "international_actual": 1269958,
+          "international_forecast": 1173308
+        },
+        {
+          "method": "damped",
+          "origin": "2026-05",
+          "h": 2,
+          "month": "2026-07",
+          "actual": 3895220,
+          "forecast": 4254703,
+          "error": 359483,
+          "domestic_actual": 2614261,
+          "domestic_forecast": 3086423,
+          "international_actual": 1280959,
+          "international_forecast": 1168280
+        },
+        {
+          "method": "damped",
+          "origin": "2026-06",
+          "h": 2,
+          "month": "2026-08",
+          "actual": 4050443,
+          "forecast": 4104595,
+          "error": 54152,
+          "domestic_actual": 2784261,
+          "domestic_forecast": 2946794,
+          "international_actual": 1266182,
+          "international_forecast": 1157801
+        },
+        {
+          "method": "damped",
+          "origin": "2026-07",
+          "h": 2,
+          "month": "2026-09",
+          "actual": 3999631,
+          "forecast": 3776035,
+          "error": -223596,
+          "domestic_actual": 2777538,
+          "domestic_forecast": 2608370,
+          "international_actual": 1222093,
+          "international_forecast": 1167665
+        },
+        {
+          "method": "damped",
+          "origin": "2026-08",
+          "h": 2,
+          "month": "2026-10",
+          "actual": 4200897,
+          "forecast": 3935787,
+          "error": -265110,
+          "domestic_actual": 2911333,
+          "domestic_forecast": 2603691,
+          "international_actual": 1289564,
+          "international_forecast": 1332096
+        }
+      ]
+    }
+  },
+  "calibration_origins": 26,
+  "band_hits": 11,
+  "widths": {
+    "1": 0.05694415434887306,
+    "2": 0.05694415434887306,
+    "3": 0.05694415434887306,
+    "4": 0.07382489888063211,
+    "5": 0.07382489888063211,
+    "6": 0.07382489888063211,
+    "7": 0.061176506957716086,
+    "8": 0.061176506957716086,
+    "9": 0.061176506957716086,
+    "10": 0.061176506957716086,
+    "11": 0.08387570986140738,
+    "12": 0.08387570986140738,
+    "13": 0.08387570986140738,
+    "14": 0.08387570986140738
+  },
+  "seasonal_indices": {
+    "domestic": {
+      "1": 1.0321390567000384,
+      "2": 1.0485162034014845,
+      "3": 0.9673660393553095,
+      "4": 0.9787486248499423,
+      "5": 1.003613293824163,
+      "6": 0.9767781258179211,
+      "7": 0.9481963643144505,
+      "8": 0.9749168119646275,
+      "9": 0.9805985057620185,
+      "10": 0.9654855721885816,
+      "11": 1.054629391952853,
+      "12": 1.0690120098686104
+    },
+    "international": {
+      "1": 1.0491917196790208,
+      "2": 1.0092009948509622,
+      "3": 0.9534275150666865,
+      "4": 0.9351253306666056,
+      "5": 0.9914271840868554,
+      "6": 0.9773672190363509,
+      "7": 0.978745166260804,
+      "8": 0.9601489219476249,
+      "9": 0.945808457085955,
+      "10": 0.9687443709676538,
+      "11": 1.0892846722270966,
+      "12": 1.1415284481243841
+    }
+  }
+}
